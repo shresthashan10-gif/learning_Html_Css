@@ -1,0 +1,30 @@
+.box_model {
+  height: 100px;
+  width: 100px;
+  /* border-width: 1px;
+  border-style: solid;
+  border-color: red; */
+
+  /* can and can't do */
+
+  /* border: 1px red;     doesn't work
+  border: solid;          works
+  border: 1px;            doesn't work
+  border: solid red;      works
+  border: red;            doesn't work */
+  /* border: red 10px dashed;             works */
+  border: 10px dotted blue;
+  margin: 5px;
+  padding: 10px;
+}
+.learningFlex {
+  display: flex;
+  gap: 10px;
+  flex-flow: row-reverse wrap;
+  /* flex-wrap: wrap-reverse; */
+  /* flex-wrap: wrap; */
+  /* flex-direction: row; */
+  /* flex-direction: column; */
+  /* flex-direction: row-reverse; */
+  /* flex-direction: column-reverse; */
+}

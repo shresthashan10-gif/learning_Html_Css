@@ -1,0 +1,22 @@
+h1 {
+  text-align: center;
+  color: purple;
+  font-family: fantasy;
+}
+.flex-container {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+.flex-container div {
+  height: 100px;
+  width: 100px;
+  gap: 10px;
+  border: solid;
+  border-color: purple;
+  background-color: lightskyblue;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}

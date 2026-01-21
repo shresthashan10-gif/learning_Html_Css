@@ -1,0 +1,77 @@
+h1 {
+  text-align: center;
+  color: purple;
+  font-family: fantasy;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) minmax(80px, 1fr);
+  /* grid-template-columns: auto auto auto; */
+  /* grid-template-columns: 80px 200px auto; */
+  /* grid-template-columns: 1fr 1fr 1fr; */
+  /* grid-template-columns: 1fr 2fr 1fr; */
+  gap: 100px;
+}
+.box1 {
+  height: 100px;
+  width: 100px;
+  border: solid;
+  font-size: 10px;
+  /* solution to make text in center */
+  /* solution1 */
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  border-color: purple;
+  background-color: lightskyblue;
+}
+.box2 {
+  height: 100px;
+  /* color: aqua; */
+  width: 100px;
+  border: solid;
+  font-size: 10px;
+  /* solution2 */
+  text-align: center;
+  line-height: 100px;
+  border-color: purple;
+  background-color: lightskyblue;
+}
+.box3 {
+  height: 100px;
+  /* color: aqua; */
+  width: 100px;
+  border: solid;
+  font-size: 10px;
+  /* solution3 */
+  box-sizing: border-box;
+  padding-top: 40px;
+  text-align: center;
+  border-color: purple;
+  background-color: lightskyblue;
+}
+.box4 {
+  height: 100px;
+  /* color: aqua; */
+  width: 100px;
+  border: solid;
+  font-size: 10px;
+  /* solution4 */
+  display: grid;
+  place-items: center;
+  border-color: purple;
+  background-color: lightskyblue;
+}
+.box5 {
+  height: 100px;
+  /* color: aqua; */
+  width: 100px;
+  border: solid;
+  font-size: 10px;
+  /* solution5  */
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  border-color: purple;
+  background-color: lightskyblue;
+}

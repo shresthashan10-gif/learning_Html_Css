@@ -1,0 +1,31 @@
+  <script>
+      function showSection(sectionIdToShow) {
+
+        const sections = [
+          document.getElementById("home-content"), 
+          document.getElementById("menu-section"),
+          document.getElementById("about-section"),
+          document.getElementById("contact-section"),
+        ];
+
+
+        sections.forEach((section) => {
+          if (section) {
+            section.classList.add("hidden");
+          }
+        });
+
+        const sectionToShow = document.getElementById(sectionIdToShow);
+        if (sectionToShow) {
+          sectionToShow.classList.remove("hidden");
+
+          // Optional: Scroll to the top of the content for a smoother feel
+          sectionToShow.scrollIntoView({ behavior: "smooth" });
+        }
+      }
+
+      // Ensure the initial view is the home content when the page loads
+      document.addEventListener("DOMContentLoaded", () => {
+        showSection("home-content");
+      });
+    </script>

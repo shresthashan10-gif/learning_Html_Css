@@ -1,0 +1,136 @@
+   <style>
+    
+      .hidden {
+        display: none !important; 
+      }
+
+      body {
+        font-family: sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f7f7f7;
+        color: #333;
+      }
+
+      h1,
+      h2,
+      h3 {
+        color: #cc0000;
+        text-align: center;
+      }
+
+      .section-box {
+        border: 1px solid #ccc;
+        padding: 20px;
+        margin: 20px auto;
+        max-width: 600px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .hero-container {
+        background-color: #a52a2a;
+        color: white;
+        padding: 40px 0;
+        text-align: center;
+        margin-bottom: 25px;
+        border-radius: 0 0 8px 8px;
+        z-index: 10;
+      }
+
+      .nav-bar {
+        margin-bottom: 20px;
+      }
+      .nav-bar a {
+        color: white;
+        text-decoration: none;
+        padding: 5px 15px;
+        font-weight: bold;
+        transition: color 0.2s;
+      }
+      .nav-bar a:hover {
+        color: #ff9999;
+      }
+
+      .action-button,
+      .back-button {
+        display: inline-block;
+        background-color: white;
+        color: #a52a2a;
+        border: none;
+        padding: 10px 20px;
+        font-size: 1rem;
+        cursor: pointer;
+        border-radius: 20px;
+        margin: 5px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: background-color 0.2s;
+      }
+      .action-button:hover {
+        background-color: #eee;
+      }
+
+      .back-button {
+        display: block;
+        width: fit-content;
+        margin: 20px auto 0 auto;
+        background-color: #333;
+        color: white;
+        padding: 8px 15px;
+        border-radius: 20px;
+        transition: background-color 0.2s;
+      }
+      .back-button:hover {
+        background-color: #555;
+      }
+
+      .price {
+        font-weight: bold;
+        color: #a52a2a;
+        float: right;
+        padding: 2px 5px;
+        border: 1px solid #a52a2a;
+        border-radius: 4px;
+      }
+
+      .menu-item {
+        padding: 10px 0;
+        border-bottom: 1px dashed #eee;
+      }
+
+      .clear-float {
+        clear: both;
+      }
+
+      .chef-details-box {
+        overflow: auto;
+        padding-top: 15px;
+        margin-top: 15px;
+        border-top: 1px dashed #eee;
+      }
+      .chef-image {
+        float: right;
+        margin-left: 15px;
+        border-radius: 50%;
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      .restaurant-image {
+        display: block;
+        margin: 25px auto 10px auto;
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      }
+      .chef-name {
+        font-weight: bold;
+        font-size: 1.1em;
+        color: #555;
+        margin-top: 10px;
+      }
+    </style>

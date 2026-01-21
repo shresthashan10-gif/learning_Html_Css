@@ -1,0 +1,38 @@
+.abc {
+  height: 100px;
+  width: 100px;
+  border-width: 20px;
+  border-radius: 1px;
+  border-style: solid;
+  border-color: orange;
+}
+.a {
+  border-color: red;
+}
+.b {
+  border-width: 5px;
+}
+.c {
+  border-radius: 20px;
+}
+.d {
+  border-style: dotted;
+}
+li {
+  font-size: 20px;
+  font-family: Verdana, sans-serif;
+  color: purple;
+}
+h3 {
+  font-size: 35px;
+  color: aqua;
+}
+div {
+  color: red;
+}
+.class_selector {
+  color: green;
+}
+#id_selector {
+  color: blue;
+}
